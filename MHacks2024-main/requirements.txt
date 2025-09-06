@@ -1,0 +1,10 @@
+pymongo 
+streamlit
+pandas
+scikit-learn
+email-validator
+sendgrid
+bcrypt
+requests
+sentence-transformers
+streamlit_calendar
